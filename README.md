@@ -1,9 +1,6 @@
 # 🛍️ TripSaver — Real-Time Local Store Inventory Platform
 
 > A full-stack project currently under development that helps customers check real-time product availability in nearby retail stores before visiting — reducing wasted trips while giving retailers simple, powerful inventory management tools.
-
-**Status:** 🚧 Under Active Development (20–25% complete)
-
 ---
 
 ## 💡 The Problem
@@ -86,20 +83,6 @@ TripSaver/
 - Home page with product listings
 - PostgreSQL database integration
 - Flask REST API structure
-
-### 🔄 In Progress
-- Product search
-- Nearby store results
-- Reservation system
-
-### 📅 Planned
-- Restock notifications
-- Barcode scanner
-- Google Maps integration
-- Automatic inventory updates via POS
-- Analytics dashboard
-- Ad spend optimization (Mode 2)
-
 ---
 
 ## ⚙️ Getting Started
