@@ -118,14 +118,6 @@ python app.py
 
 ---
 
-## 🙋 About This Project
-
-This is a personal side project I'm building while working as a Software Engineer Trainee. The goal is to solve two real, everyday problems for small local retailers — and to grow as a full-stack developer in the process.
-
-I'm sharing the journey publicly — follow along on [LinkedIn](#) for weekly updates.
-
----
-
 ## 📄 License
 
 This project is for learning and personal development purposes.
